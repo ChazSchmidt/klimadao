@@ -8,7 +8,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@axelar-network/axelarjs-sdk": "^0.16.1",
+    "@axelar-network/axelarjs-sdk": "^0.22.0",
     "@emotion/server": "^11.11.0",
     "@mui/icons-material": "^5.11.16",
     "@mui/material": "^5.15.15",
